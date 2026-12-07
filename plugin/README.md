@@ -35,7 +35,7 @@ The plugin stores nothing and runs nothing when you install or use it: it is one
 - Your wishlists, wishes, reservations, gifts and Secret Santa groups are read from and saved to `www.getwish.app`, only for the account you connect and the permissions you grant at sign-in (`wishapp:read`, `wishapp:write`, and `profile` and `email` for your name and email address).
 - Shop links in answers go through WishApp's link redirect at `go.getwish.app` to the shop's own site. Image links in answers point to `cdn.getwish.app`, `www.getwish.app` or the shop's own image host.
 - When you add a wish from a link without a title, image or price, WishApp's server reads them from that shop page, using its page-fetching and AI extraction providers.
-- The tools never show a list's owner or collaborators what's reserved on it, or by whom. Addresses and private Secret Santa links are never available through the tools.
+- The tools never show a list's owner or collaborators what other people reserved on it, or who reserved it. Addresses and private Secret Santa links are never available through the tools.
 
 You can disconnect at any time in WishApp under Settings. See the [privacy policy](https://www.getwish.app/privacy) and [terms](https://www.getwish.app/terms).
 
