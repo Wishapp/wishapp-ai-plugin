@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "wishapp",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Manage WishApp wishlists from ChatGPT: add wishes from any shop link, share lists, reserve gifts on friends' lists (by default the owner can't see what's reserved), keep track of given and received gifts, browse gift ideas and run Secret Santa groups.",
   "author": {
     "name": "WishApp",
