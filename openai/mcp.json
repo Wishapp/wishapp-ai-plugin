@@ -6,7 +6,12 @@
       "url": "https://www.getwish.app/api/mcp",
       "extensions": {
         "com.openai": {
-          "auth": { "type": "oauth", "client": { "mode": "cimd" } }
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://www.getwish.app/api/auth/oauth2/authorize",
+            "tokenUrl": "https://www.getwish.app/api/auth/oauth2/token",
+            "client": { "mode": "cimd" }
+          }
         }
       }
     }
