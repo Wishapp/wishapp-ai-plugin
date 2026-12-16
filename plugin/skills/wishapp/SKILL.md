@@ -32,7 +32,7 @@ A list can have its own categories, such as Books or Lego, each with a name and 
 
 - `get_wishlist` returns the list's `categories` and each wish's `category` only with `includeCategories: true`. Set it when the user asks about categories and before you give a wish one, and follow `nextCursor` on a long list.
 - To put a wish in a category, send that category's `id` as `categoryId` in `add_item` or `update_item`; an id works only on its own list. In `update_item`, `categoryId: null` takes the wish out of its category and leaving it out keeps it. The returned wish names its `category` only when you sent `categoryId`.
-- The tools can't create, rename or delete categories. If the user names a category the list doesn't have, say so and tell them categories are made in the WishApp app or on the website, under Categories in the list's menu. Offer to add the wish without a category in the meantime.
+- The tools can't create, rename or delete categories. If the user names a category the list doesn't have, say so and tell them categories are made in the WishApp app or on the website, from the list's Categories filter (Manage categories). Offer to add the wish without a category in the meantime.
 
 ## A friend's list and reservations
 
